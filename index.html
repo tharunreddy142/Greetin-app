@@ -1,22 +1,33 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Greeting App</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Greeting App</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <main class="container">
-        <div class="card">
-            <label for="name" class="label">Enter Your Name</label>
-            <input id="name" class="input" type="text" placeholder="Type your name here" />
-            <button id="greet" class="btn">Greet</button>
-            <div id="greeting" class="greeting" aria-live="polite"></div>
+    <div class="background-container"></div>
+
+    <div class="container">
+        <div class="greeting-card">
+            <h1 class="label">Enter Your Name</h1>
+
+            <input type="text" id="nameInput" class="name-input" placeholder="Type your name here" autocomplete="off" />
+
+            <button id="greetBtn" class="greet-button">Greet</button>
+
+            <div id="greetingMessage" class="greeting-message"></div>
         </div>
-    </main>
+    </div>
+
+    <!-- Animation containers -->
+    <div id="confettiContainer" class="animation-container"></div>
+    <div id="popperContainer" class="animation-container"></div>
+    <canvas id="burstCanvas" class="burst-canvas"></canvas>
+
     <script src="script.js"></script>
 </body>
 
